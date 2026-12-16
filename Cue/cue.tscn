@@ -1,0 +1,8 @@
+[gd_scene format=3 uid="uid://gd45fsxkj5tp"]
+
+[node name="Cue" type="Node2D" unique_id=1369490297]
+
+[node name="Stick" type="Line2D" parent="." unique_id=332159743]
+points = PackedVector2Array(-24, 0, -324, 0)
+width = 8.0
+default_color = Color(0.86, 0.49364, 0.24940002, 1)

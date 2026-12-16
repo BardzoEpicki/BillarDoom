@@ -1,0 +1,29 @@
+[gd_scene format=3 uid="uid://buluhq7od770f"]
+
+[ext_resource type="Script" uid="uid://bu1umaqhim408" path="res://Table/table.gd" id="1_6e54x"]
+[ext_resource type="PackedScene" uid="uid://gd45fsxkj5tp" path="res://Cue/cue.tscn" id="1_gi8cj"]
+[ext_resource type="Script" uid="uid://bis3casxvticf" path="res://Cue/cue.gd" id="3_0lnib"]
+
+[node name="Table" type="Node2D" unique_id=40445042]
+script = ExtResource("1_6e54x")
+
+[node name="Frame" type="ColorRect" parent="." unique_id=698322388]
+offset_left = 50.0
+offset_top = 50.0
+offset_right = 910.0
+offset_bottom = 510.0
+mouse_filter = 2
+color = Color(0.5529977, 0.12356461, 9.62615e-08, 1)
+
+[node name="Felt" type="ColorRect" parent="." unique_id=1312532992]
+offset_left = 80.0
+offset_top = 80.0
+offset_right = 880.0
+offset_bottom = 480.0
+mouse_filter = 2
+color = Color(0.04249996, 0.51, 0, 1)
+
+[node name="Balls" type="Node2D" parent="." unique_id=1922230097]
+
+[node name="Cue" parent="." unique_id=1369490297 instance=ExtResource("1_gi8cj")]
+script = ExtResource("3_0lnib")
