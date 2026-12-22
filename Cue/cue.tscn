@@ -1,8 +1,12 @@
 [gd_scene format=3 uid="uid://gd45fsxkj5tp"]
 
+[ext_resource type="Texture2D" uid="uid://c6w7cmqk8r0if" path="res://Cue/kij.svg" id="1_obqoj"]
+
 [node name="Cue" type="Node2D" unique_id=1369490297]
 
-[node name="Stick" type="Line2D" parent="." unique_id=332159743]
-points = PackedVector2Array(-24, 0, -324, 0)
-width = 8.0
-default_color = Color(0.86, 0.49364, 0.24940002, 1)
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1295200936]
+position = Vector2(-174, 0)
+rotation = 1.5707964
+scale = Vector2(0.405, 0.405)
+texture = ExtResource("1_obqoj")
+offset = Vector2(95, 0)

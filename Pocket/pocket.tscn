@@ -1,3 +1,6 @@
 [gd_scene format=3 uid="uid://dajooreu0e7x5"]
 
+[ext_resource type="Script" uid="uid://l16yw4wfp8ir" path="res://Pocket/pocket.gd" id="1_q6lvv"]
+
 [node name="Pocket" type="Node2D" unique_id=1940830044]
+script = ExtResource("1_q6lvv")

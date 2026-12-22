@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 595.276 841.89">
+  <defs>
+    <style>
+      .cls-1{fill:#ceb99e}
+      .cls-2{fill:#222023}
+    </style>
+  </defs>
+  <title>kij</title>
+  <g id="Layer_1" data-name="Layer 1">
+    <g>
+      <path d="M199.632 49.341 L199.632 49.341 C203.002 49.341 205.75 52.042 205.807 55.411 L218.355 794.563 C218.471 801.388 212.97 806.984 206.144 806.984 L206.144 806.984 C199.194 806.984 193.561 801.35 193.561 794.401 L193.561 55.412 C193.561 52.059 196.279 49.341 199.632 49.341 Z" class="cls-1"/>
+      <polygon points="203.474,481.12 218.357,795.54 193.551,795.54" class="cls-2"/>
+      <ellipse cx="205.959" cy="794.986" rx="12.398" ry="11.997" class="cls-2"/>
+      <polygon points="193.561,481.151 218.367,794.986 193.561,794.986" class="cls-2"/>
+      <polyline points="218.357,794.955 213.038,481.353 193.551,794.955" class="cls-2"/>
+    </g>
+  </g>
+</svg>
